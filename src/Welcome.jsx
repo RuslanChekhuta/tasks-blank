@@ -1,11 +1,14 @@
-// TODO: Создай функциональный компонент WelcomeMessage
-// Подсказка: Не забудь про экспорт!
+const AppStatus = () => {
+  return <span>Статус: Обучение в процессе</span>;
+};
 
 function WelcomeMessage() {
   return (
-    // TODO: Реализуй разметку из Задачи 2
-    // Вставь сюда компонент AppStatus в Задаче 3
-    <></>
+    <div>
+      <h2>Добро пожаловать!</h2>
+      <hr />
+      <AppStatus />
+    </div>
   );
 }
 
